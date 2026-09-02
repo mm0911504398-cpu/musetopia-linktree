@@ -142,36 +142,20 @@
 
     .coming-soon {
       width: 100%;
-      min-height: 128px;
+      min-height: 104px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      margin: 0 0 16px;
-      padding: 20px;
-      border: 2px solid var(--gold-strong);
+      gap: 10px;
+      margin-top: 12px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
       border-radius: 16px;
-      background: var(--gold-soft);
-      box-shadow: 0 12px 26px rgba(176, 138, 69, .16);
+      background: var(--card);
+      box-shadow: var(--card-shadow);
       color: inherit;
       text-align: center;
-      text-decoration: none;
-      -webkit-tap-highlight-color: transparent;
-      transition: transform .18s ease, border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
-    }
-
-    .coming-soon:focus-visible {
-      outline: 3px solid rgba(196, 163, 110, .32);
-      outline-offset: 3px;
-    }
-
-    .coming-soon:hover,
-    .coming-soon:active {
-      transform: translateY(-2px);
-      border-color: var(--gold-strong);
-      background: var(--gold-soft);
-      box-shadow: 0 12px 24px rgba(176, 138, 69, .16);
     }
 
     .coming-soon-main {
@@ -180,26 +164,25 @@
     }
 
     .coming-soon-title {
-      font-size: 19px;
+      font-size: 16px;
       font-weight: 700;
       line-height: 1.25;
     }
 
     .coming-soon-note {
       color: var(--gold);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: .04em;
     }
 
     .coming-soon-status {
       flex: 0 0 auto;
-      padding: 8px 13px;
-      border: 1px solid var(--gold);
+      padding: 6px 9px;
+      border: 1px solid rgba(176, 138, 69, .3);
       border-radius: 999px;
-      background: var(--gold);
-      color: #fff;
-      font-size: 12px;
+      color: var(--muted);
+      font-size: 11px;
       font-weight: 700;
       white-space: nowrap;
     }
@@ -304,8 +287,8 @@
       }
 
       .coming-soon {
-        min-height: 116px;
-        padding: 18px 12px;
+        min-height: 96px;
+        padding: 14px 12px;
       }
 
       .coming-soon-title {
@@ -322,14 +305,6 @@
         <h1>慕亞音樂藝術</h1>
         <p class="tagline">Music &amp; Art Studio</p>
       </header>
-
-      <a class="coming-soon" href="https://reurl.cc/N2dlRx" target="_blank" rel="noopener noreferrer" aria-label="免費體驗課，期間限定 7 至 9 月，開放預約中">
-        <span class="coming-soon-main">
-          <span class="coming-soon-title">免費體驗課</span>
-          <span class="coming-soon-note">期間限定（7-9月）</span>
-        </span>
-        <span class="coming-soon-status">開放預約中</span>
-      </a>
 
       <nav class="grid" aria-label="主要連結">
         <a class="tile" href="https://reurl.cc/18zVn8" target="_blank" rel="noopener noreferrer" aria-label="琴房預約">
@@ -357,6 +332,14 @@
           <span class="label">官方 LINE</span>
         </a>
       </nav>
+
+      <div class="coming-soon" role="note" aria-label="免費體驗課，期間限定，尚未開放">
+        <span class="coming-soon-main">
+          <span class="coming-soon-title">免費體驗課</span>
+          <span class="coming-soon-note">期間限定</span>
+        </span>
+        <span class="coming-soon-status">尚未開放</span>
+      </div>
 
       <p class="footer">預約、租借與諮詢入口</p>
 
