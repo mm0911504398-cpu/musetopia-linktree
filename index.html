@@ -5,19 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbfaf7">
   <meta name="description" content="慕亞音樂藝術連結入口：琴房預約、樂器租借、上課諮詢、官方 LINE。">
+  <link rel="canonical" href="https://mm0911504398-cpu.github.io/musetopia-linktree/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fbfaf7' stroke='%23c4a36e' stroke-width='3'/%3E%3Cellipse cx='25' cy='44' rx='8' ry='6.2' transform='rotate(-18 25 44)' fill='none' stroke='%23a9823c' stroke-width='3.5'/%3E%3Cpath d='M32.5 42V16C40.5 17.2 46.5 21.8 47.8 29' fill='none' stroke='%23a9823c' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="慕亞音樂藝術">
+  <meta property="og:title" content="慕亞音樂藝術｜MuseTopia Music &amp; Art Studio">
+  <meta property="og:description" content="慕亞音樂藝術連結入口：琴房預約、樂器租借、上課諮詢、官方 LINE。">
+  <meta property="og:url" content="https://mm0911504398-cpu.github.io/musetopia-linktree/">
+  <meta property="og:image" content="https://mm0911504398-cpu.github.io/musetopia-linktree/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MuseTopia Music Art Performance 慕亞音樂藝術">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="慕亞音樂藝術｜MuseTopia Music &amp; Art Studio">
+  <meta name="twitter:description" content="慕亞音樂藝術連結入口：琴房預約、樂器租借、上課諮詢、官方 LINE。">
+  <meta name="twitter:image" content="https://mm0911504398-cpu.github.io/musetopia-linktree/assets/og-image.png">
   <title>慕亞音樂藝術</title>
   <style>
     :root {
       --bg: #f4efe7;
       --panel: #fbfaf7;
       --card: #fffefc;
+      --coming-bg: #f6f1e8;
       --text: #24201b;
-      --muted: #8f8068;
+      --muted: #6d5f4b;
       --line: #e4d9c8;
-      --gold: #b08a45;
+      --gold: #a9823c;
+      --gold-text: #856122;
       --gold-strong: #c4a36e;
       --gold-soft: #fff7e8;
-      --shadow: 0 20px 52px rgba(46, 38, 27, .16);
+      --gold-soft-hover: #ffefd4;
+      --shadow: 0 20px 52px rgba(46, 38, 27, .14);
       --card-shadow: 0 8px 18px rgba(80, 61, 34, .06);
     }
 
@@ -28,12 +47,13 @@
     html {
       min-height: 100%;
       background:
-        radial-gradient(circle at top left, rgba(255, 255, 255, .9), transparent 34rem),
+        radial-gradient(circle at top left, rgba(255, 255, 255, .92), transparent 34rem),
         var(--bg);
     }
 
     body {
       min-height: 100vh;
+      min-height: 100dvh;
       margin: 0;
       display: grid;
       place-items: center;
@@ -41,6 +61,7 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       letter-spacing: 0;
+      -webkit-font-smoothing: antialiased;
     }
 
     main {
@@ -49,11 +70,12 @@
 
     .linktree {
       width: 100%;
-      min-height: min(760px, calc(100vh - 40px));
+      min-height: min(720px, calc(100vh - 40px));
+      min-height: min(720px, calc(100dvh - 40px));
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
-      padding: 58px 20px 22px;
+      padding: 46px 20px 26px;
       border: 1px solid rgba(228, 217, 200, .9);
       border-radius: 30px;
       background: var(--panel);
@@ -62,12 +84,13 @@
 
     .brand {
       text-align: center;
-      padding: 8px 0 24px;
+      padding: 6px 0 24px;
     }
 
     .brand-logo {
       width: min(100%, 260px);
       height: auto;
+      aspect-ratio: 1194 / 302;
       display: block;
       margin: 0 auto 18px;
     }
@@ -83,7 +106,7 @@
       margin: 8px 0 0;
       color: var(--muted);
       font-size: 12px;
-      letter-spacing: .03em;
+      letter-spacing: .04em;
     }
 
     .grid {
@@ -93,7 +116,7 @@
     }
 
     .tile {
-      min-height: 108px;
+      min-height: 110px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -112,7 +135,7 @@
     }
 
     .tile:focus-visible {
-      outline: 3px solid rgba(196, 163, 110, .32);
+      outline: 3px solid rgba(196, 163, 110, .42);
       outline-offset: 3px;
     }
 
@@ -125,79 +148,172 @@
     }
 
     .icon {
+      width: 38px;
       height: 38px;
       display: grid;
       place-items: center;
       color: var(--gold);
-      font-size: 33px;
-      line-height: 1;
     }
 
-    .line-icon {
-      color: #9a7536;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 0;
-    }
-
-    .coming-soon {
-      width: 100%;
-      min-height: 104px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 12px;
-      padding: 16px 18px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      background: var(--card);
-      box-shadow: var(--card-shadow);
-      color: inherit;
-      text-align: center;
-    }
-
-    .coming-soon-main {
-      display: grid;
-      gap: 4px;
-    }
-
-    .coming-soon-title {
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.25;
-    }
-
-    .coming-soon-note {
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .04em;
-    }
-
-    .coming-soon-status {
-      flex: 0 0 auto;
-      padding: 6px 9px;
-      border: 1px solid rgba(176, 138, 69, .3);
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
+    .icon svg {
+      width: 36px;
+      height: 36px;
+      display: block;
     }
 
     .label {
       font-size: 15px;
       font-weight: 700;
       line-height: 1.25;
-      letter-spacing: 0;
+      letter-spacing: .02em;
+    }
+
+    .tile-coming-soon {
+      min-height: 110px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 14px 10px;
+      border: 1px dashed rgba(169, 130, 60, .42);
+      border-radius: 16px;
+      background: var(--coming-bg);
+      color: inherit;
+      text-align: center;
+      cursor: default;
+      user-select: none;
+    }
+
+    .coming-soon-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: .02em;
+    }
+
+    .coming-soon-note {
+      color: var(--gold-text);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    .coming-soon-status {
+      margin-top: 3px;
+      padding: 4px 10px;
+      border: 1px solid rgba(169, 130, 60, .28);
+      border-radius: 999px;
+      background: rgba(255, 254, 252, .85);
+      color: var(--muted);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: .03em;
+      white-space: nowrap;
+    }
+
+    .line-cta {
+      width: 100%;
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 14px;
+      padding: 16px 18px;
+      border: 1.5px solid rgba(196, 163, 110, .72);
+      border-radius: 16px;
+      background: var(--gold-soft);
+      box-shadow: 0 10px 22px rgba(176, 138, 69, .12);
+      color: inherit;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform .18s ease, border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+    }
+
+    .line-cta:focus-visible {
+      outline: 3px solid rgba(196, 163, 110, .48);
+      outline-offset: 3px;
+    }
+
+    .line-cta:hover,
+    .line-cta:active {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      background: var(--gold-soft-hover);
+      box-shadow: 0 14px 28px rgba(176, 138, 69, .18);
+    }
+
+    .line-cta-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(196, 163, 110, .45);
+      border-radius: 12px;
+      background: var(--card);
+      color: var(--gold);
+    }
+
+    .line-cta-icon svg {
+      width: 30px;
+      height: 30px;
+      display: block;
+    }
+
+    .line-cta-body {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: grid;
+      gap: 3px;
+      text-align: left;
+    }
+
+    .line-cta-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: .02em;
+    }
+
+    .line-cta-sub {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.3;
+      letter-spacing: .02em;
+    }
+
+    .line-cta-arrow {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      transition: transform .18s ease;
+    }
+
+    .line-cta:hover .line-cta-arrow,
+    .line-cta:active .line-cta-arrow {
+      transform: translateX(3px);
+    }
+
+    .line-cta-arrow svg {
+      width: 18px;
+      height: 18px;
+      display: block;
+    }
+
+    .bottom {
+      margin-top: auto;
+      padding-top: 24px;
     }
 
     .footer {
-      margin: 20px 0 0;
-      color: #9a8b76;
-      font-size: 11px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
       text-align: center;
       letter-spacing: .04em;
     }
@@ -206,12 +322,13 @@
       display: flex;
       justify-content: center;
       gap: 14px;
-      margin-top: 18px;
+      margin-top: 14px;
     }
 
     .quick-action {
       width: 46px;
       height: 46px;
+      padding: 0;
       display: grid;
       place-items: center;
       border: 1px solid var(--line);
@@ -219,46 +336,56 @@
       background: var(--card);
       box-shadow: 0 7px 16px rgba(80, 61, 34, .06);
       color: var(--gold);
+      font: inherit;
       text-decoration: none;
+      cursor: pointer;
       -webkit-tap-highlight-color: transparent;
       transition: transform .18s ease, border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
     }
 
-    .quick-action:hover,
-    .quick-action:active,
     .quick-action:focus-visible {
+      outline: 3px solid rgba(196, 163, 110, .42);
+      outline-offset: 3px;
+    }
+
+    .quick-action:hover,
+    .quick-action:active {
       transform: translateY(-2px);
       border-color: var(--gold-strong);
       background: var(--gold-soft);
       box-shadow: 0 10px 20px rgba(176, 138, 69, .14);
-      outline: none;
-    }
-
-    .quick-action[aria-disabled="true"] {
-      opacity: .72;
-      cursor: default;
-    }
-
-    .quick-action[aria-disabled="true"]:hover,
-    .quick-action[aria-disabled="true"]:active,
-    .quick-action[aria-disabled="true"]:focus-visible {
-      transform: none;
-      border-color: var(--line);
-      background: var(--card);
-      box-shadow: 0 7px 16px rgba(80, 61, 34, .06);
     }
 
     .quick-action svg {
       width: 21px;
       height: 21px;
       stroke: currentColor;
+      display: block;
     }
 
-    .quick-action-text {
-      color: var(--gold);
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 100;
+      padding: 10px 18px;
+      border: 1px solid rgba(196, 163, 110, .38);
+      border-radius: 999px;
+      background: rgba(36, 32, 27, .92);
+      color: #fbfaf7;
       font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 0;
+      font-weight: 600;
+      letter-spacing: .03em;
+      box-shadow: 0 10px 28px rgba(36, 32, 27, .24);
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 10px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
     }
 
     @media (max-width: 340px) {
@@ -268,7 +395,8 @@
 
       .linktree {
         min-height: calc(100vh - 24px);
-        padding: 38px 14px 18px;
+        min-height: calc(100dvh - 24px);
+        padding: 36px 14px 20px;
         border-radius: 24px;
       }
 
@@ -276,23 +404,58 @@
         font-size: 19px;
       }
 
-      .tile {
+      .tile,
+      .tile-coming-soon {
         min-height: 100px;
-        padding: 14px 8px;
+        padding: 12px 8px;
       }
 
       .icon {
+        width: 34px;
         height: 34px;
-        font-size: 30px;
       }
 
-      .coming-soon {
-        min-height: 96px;
-        padding: 14px 12px;
+      .icon svg {
+        width: 32px;
+        height: 32px;
       }
 
       .coming-soon-title {
+        font-size: 14px;
+      }
+
+      .line-cta {
+        min-height: 74px;
+        gap: 12px;
+        padding: 14px;
+      }
+
+      .line-cta-icon {
+        width: 38px;
+        height: 38px;
+      }
+
+      .line-cta-icon svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      .line-cta-title {
         font-size: 15px;
+      }
+
+      .line-cta-sub {
+        font-size: 11px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tile,
+      .line-cta,
+      .line-cta-arrow,
+      .quick-action,
+      .toast {
+        transition: none;
       }
     }
   </style>
@@ -301,84 +464,187 @@
   <main>
     <section class="linktree" aria-label="慕亞音樂藝術連結入口">
       <header class="brand">
-        <img class="brand-logo" src="https://mm0911504398-cpu.github.io/musetopia-linktree/assets/musetopia-logo-transparent.png" alt="MuseTopia Music Art Performance">
+        <img
+          class="brand-logo"
+          src="https://mm0911504398-cpu.github.io/musetopia-linktree/assets/musetopia-logo-transparent.png"
+          onerror="this.onerror=null;this.src='./assets/musetopia-logo-transparent.png';"
+          alt="MuseTopia Music Art Performance"
+          width="1194"
+          height="302"
+          decoding="async"
+        >
         <h1>慕亞音樂藝術</h1>
         <p class="tagline">Music &amp; Art Studio</p>
       </header>
 
-      <nav class="grid" aria-label="主要連結">
-        <a class="tile" href="https://reurl.cc/18zVn8" target="_blank" rel="noopener noreferrer" aria-label="琴房預約">
-          <span class="icon" aria-hidden="true">🎹</span>
+      <nav class="grid" aria-label="主要服務">
+        <a class="tile" href="https://reurl.cc/18zVn8" target="_blank" rel="noopener noreferrer">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" focusable="false">
+              <rect x="5" y="9" width="26" height="18" rx="3" stroke="currentColor" stroke-width="1.85"/>
+              <path d="M10.2 19V27M15.4 19V27M20.6 9V27M25.8 19V27" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <rect x="8.9" y="9" width="2.6" height="10.2" rx="0.7" fill="currentColor"/>
+              <rect x="14.1" y="9" width="2.6" height="10.2" rx="0.7" fill="currentColor"/>
+              <rect x="24.5" y="9" width="2.6" height="10.2" rx="0.7" fill="currentColor"/>
+            </svg>
+          </span>
           <span class="label">琴房預約</span>
         </a>
 
-        <a class="tile" href="https://reurl.cc/7El8ZD" target="_blank" rel="noopener noreferrer" aria-label="樂器租借">
-          <span class="icon" aria-hidden="true">🎻</span>
+        <a class="tile" href="https://reurl.cc/7El8ZD" target="_blank" rel="noopener noreferrer">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" focusable="false">
+              <g transform="translate(18 18) rotate(34) scale(1.06) translate(-18 -18)">
+                <path d="M18 12.2C14.6 12.2 12.8 14.3 13.2 16.9C13.5 18.4 14.8 19.1 14.8 20.4C14.8 21.7 11.9 22.6 11.7 25.9C11.5 29.4 14.3 31.6 18 31.6C21.7 31.6 24.5 29.4 24.3 25.9C24.1 22.6 21.2 21.7 21.2 20.4C21.2 19.1 22.5 18.4 22.8 16.9C23.2 14.3 21.4 12.2 18 12.2Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+                <path d="M18 4.2V25.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                <path d="M16.2 6.2H19.8M16.4 8.6H19.6" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/>
+                <path d="M15.8 25.2H20.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M18 28.4V31.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </span>
           <span class="label">樂器租借</span>
         </a>
 
-        <a class="tile" href="https://reurl.cc/EmLgon" target="_blank" rel="noopener noreferrer" aria-label="上課諮詢">
+        <a class="tile" href="https://reurl.cc/EmLgon" target="_blank" rel="noopener noreferrer">
           <span class="icon" aria-hidden="true">
-            <svg width="39" height="38" viewBox="0 0 78 76" fill="none" focusable="false">
-              <path d="M45 10V49C45 58.4 37.4 66 28 66C20.8 66 15 61.5 15 56C15 50.5 20.8 46 28 46C33.2 46 37.7 48.4 40 51.9" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M45 14C55 13 60 16 63 22" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+            <svg viewBox="0 0 36 36" fill="none" focusable="false">
+              <ellipse cx="13.8" cy="25.2" rx="4.6" ry="3.6" transform="rotate(-18 13.8 25.2)" stroke="currentColor" stroke-width="1.85"/>
+              <path d="M18.1 24V8.5C22.7 9.2 26.1 11.8 26.8 16" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
           <span class="label">上課諮詢</span>
         </a>
 
-        <a class="tile" href="https://lin.ee/OXIVFbZ" target="_blank" rel="noopener noreferrer" aria-label="官方 LINE">
-          <span class="icon line-icon" aria-hidden="true">LINE</span>
-          <span class="label">官方 LINE</span>
-        </a>
-      </nav>
-
-      <div class="coming-soon" role="note" aria-label="免費體驗課，期間限定，尚未開放">
-        <span class="coming-soon-main">
+        <div class="tile-coming-soon" role="note">
           <span class="coming-soon-title">免費體驗課</span>
           <span class="coming-soon-note">期間限定</span>
+          <span class="coming-soon-status">尚未開放</span>
+        </div>
+      </nav>
+
+      <a class="line-cta" href="https://lin.ee/OXIVFbZ" target="_blank" rel="noopener noreferrer">
+        <span class="line-cta-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" focusable="false">
+            <path d="M18 7.5C11.1 7.5 5.5 12 5.5 17.6C5.5 21.2 7.8 24.3 11.3 26.1L10.4 29.8L14.9 27.3C15.9 27.6 16.9 27.7 18 27.7C24.9 27.7 30.5 23.2 30.5 17.6C30.5 12 24.9 7.5 18 7.5Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/>
+            <text x="18" y="20.3" text-anchor="middle" fill="currentColor" font-size="7.8" font-weight="800" letter-spacing="0.4" font-family="-apple-system, BlinkMacSystemFont, sans-serif">LINE</text>
+          </svg>
         </span>
-        <span class="coming-soon-status">尚未開放</span>
-      </div>
-
-      <p class="footer">預約、租借與諮詢入口</p>
-
-      <div class="quick-actions" aria-label="快速操作">
-        <a class="quick-action" href="https://maps.app.goo.gl/biH7BBWtZdeTBES28?g_st=com.google.maps.preview.copy" target="_blank" rel="noopener noreferrer" aria-label="導航">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 21L20 4L3 12L10.5 13.5L12 21Z" stroke-width="2" stroke-linejoin="round"/>
+        <span class="line-cta-body">
+          <span class="line-cta-title">官方 LINE</span>
+          <span class="line-cta-sub">加入官方帳號・線上專人回覆</span>
+        </span>
+        <span class="line-cta-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" focusable="false">
+            <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-        </a>
+        </span>
+      </a>
 
-        <a class="quick-action" href="https://www.instagram.com/musetopia_taipei?igsh=MTlqanNmc2xsYXVlaw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect x="5" y="5" width="14" height="14" rx="4" stroke-width="2"/>
-            <circle cx="12" cy="12" r="3.3" stroke-width="2"/>
-            <path d="M16.8 7.4H16.9" stroke-width="2.6" stroke-linecap="round"/>
-          </svg>
-        </a>
+      <footer class="bottom">
+        <p class="footer">預約、租借與諮詢入口</p>
 
-        <button class="quick-action" type="button" aria-label="分享" onclick="sharePage()">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 16V4" stroke-width="2" stroke-linecap="round"/>
-            <path d="M7 9L12 4L17 9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M5 14V19H19V14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-      </div>
+        <div class="quick-actions" aria-label="快速操作">
+          <a class="quick-action" href="https://maps.app.goo.gl/biH7BBWtZdeTBES28" target="_blank" rel="noopener noreferrer" aria-label="導航">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 21L20 4L3 12L10.5 13.5L12 21Z" stroke-width="1.9" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <a class="quick-action" href="https://www.instagram.com/musetopia_taipei/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="5" y="5" width="14" height="14" rx="4" stroke-width="1.9"/>
+              <circle cx="12" cy="12" r="3.3" stroke-width="1.9"/>
+              <path d="M16.8 7.4H16.9" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+
+          <button class="quick-action" type="button" aria-label="分享" onclick="sharePage()">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 16V4" stroke-width="1.9" stroke-linecap="round"/>
+              <path d="M7 9L12 4L17 9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M5 14V19H19V14" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </footer>
     </section>
   </main>
+
+  <div class="toast" id="share-toast" role="status" aria-live="polite"></div>
+
   <script>
-    function sharePage() {
+    const CANONICAL_URL = 'https://mm0911504398-cpu.github.io/musetopia-linktree/';
+    let toastTimer = null;
+
+    function getShareUrl() {
+      const { protocol, hostname, href } = window.location;
+      const isPublicWeb =
+        (protocol === 'https:' || protocol === 'http:') &&
+        !hostname.endsWith('googleusercontent.com') &&
+        hostname !== 'localhost' &&
+        hostname !== '127.0.0.1';
+      return isPublicWeb ? href : CANONICAL_URL;
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('share-toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('is-visible');
+      }, 2200);
+    }
+
+    async function copyToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (_) {
+          // Fall through to legacy copy
+        }
+      }
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.top = '-9999px';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (_) {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+      return copied;
+    }
+
+    async function sharePage() {
+      const url = getShareUrl();
       const shareData = {
         title: '慕亞音樂藝術',
         text: '慕亞音樂藝術預約與諮詢入口',
-        url: window.location.href
+        url
       };
 
       if (navigator.share) {
-        navigator.share(shareData);
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
       }
+
+      const copied = await copyToClipboard(url);
+      showToast(copied ? '已複製連結' : '請手動複製網址');
     }
   </script>
 </body>
